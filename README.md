@@ -1,88 +1,118 @@
 # 🏦 BankFlow – Banking Management System
 
-BankFlow is a console-based Banking Management System developed in Java using Object-Oriented Programming (OOP) principles.
+BankFlow is a B.Tech minor project that demonstrates basic banking operations using Java and Object-Oriented Programming (OOP).
 
-It simulates basic banking operations such as account creation, deposits, withdrawals, transfers, balance management, and savings account interest calculation.
+The repository contains two parts:
 
-## 🚀 Features
+1. **Java console application** — the project implementation for account creation, deposits, withdrawals, fund transfers, balance enquiry and savings interest.
+2. **Responsive web prototype** — a browser-based visual dashboard designed to adapt to desktop, tablet and mobile screens.
 
-- 🏦 Create and manage bank accounts
-- 💰 Deposit money
-- 💸 Withdraw money
-- 🔄 Transfer money between accounts
-- 📊 Display account information
-- 💵 Check current account balance
-- 📈 Apply interest to Savings Accounts
-- 🔎 Search accounts using account number
-- 🧾 Transaction handling
-- ⚠️ Basic input and account validation
+> **Important:** The web page is currently a front-end visual prototype with sample data. It is not connected to the Java console application, a database, or a real banking service. Actions on the dashboard display preview messages only.
 
-## 🛠️ Tech Stack
+## 🚀 Features demonstrated by the Java application
 
+- Create Savings and Checking accounts
+- Deposit and withdraw money
+- Transfer money between accounts
+- View account information and balances
+- Apply interest to Savings Accounts
+- Search accounts by account number
+- Maintain in-memory transaction records
+- Basic input and account validation
+
+## 📱 Responsive web prototype
+
+Open `index.html` in a browser to preview the interface. The layout includes:
+
+- Responsive dashboard and account summary
+- Accounts and recent activity panels
+- Quick-action controls for the visual demo
+- Mobile bottom navigation
+- Layout adjustments for phone, tablet and desktop screens
+
+The prototype uses illustrative sample data only. No real customer or financial information is stored.
+
+## 🛠️ Tech stack
+
+### Java application
 - Java
 - Object-Oriented Programming (OOP)
 - Arrays
 - Java Scanner
-- Git & GitHub
-- Visual Studio Code
 
-## 🧠 OOP Concepts Used
+### Web prototype
+- HTML5
+- CSS3
+- Vanilla JavaScript
+
+### Development tools
+- Visual Studio Code
+- Git & GitHub
+
+## 🧠 OOP concepts used
 
 - Encapsulation
 - Inheritance
 - Polymorphism
 - Abstraction
-- Classes & Objects
+- Classes and Objects
 - Method Overriding
 - Constructors
 - Abstract Classes
 
-## 📂 Project Structure
+## 📂 Project structure
 
 ```text
 BankFlow/
-│
 ├── BankingSystem.java
-├── .gitignore
-└── README.md
+├── index.html
+├── README.md
+└── .gitignore
 ```
 
-⚙️ How to Run
+## ⚙️ Run the Java console application
 
-1. Clone the Repository
+1. Clone the repository:
+
+   ```bash
    git clone https://github.com/anujtiwari2403-alt/BankFlow.git
-2. Open the Project
+   ```
 
-Open the BankFlow folder in VS Code or any Java-supported IDE.
+2. Open the project folder in VS Code or another Java-supported IDE.
 
-3. Compile
+3. Compile:
+
+   ```bash
    javac BankingSystem.java
-4. Run
+   ```
+
+4. Run:
+
+   ```bash
    java BankingSystem
-   💡 Project Highlights
+   ```
 
-BankFlow was developed to apply Java and Object-Oriented Programming concepts to a real-world banking use case.
+## 🌐 Preview the responsive web prototype
 
-The project demonstrates how different types of bank accounts and banking transactions can be designed and managed using Java.
+Open `index.html` directly in a modern browser, or deploy the repository as a static site using a hosting provider such as Vercel or GitHub Pages. The site uses a root-level `index.html` and does not require a build step.
 
-🔮 Future Improvements
-🖥️ Graphical User Interface
-🗄️ Database integration
-🔐 User authentication
-🌐 Web-based interface
-📜 Detailed transaction history
-📊 Admin dashboard
-🔒 Improved security and validation
-👨‍💻 Author
+## 🔮 Future improvements
 
-Anuj Tiwari
+- Connect the web interface to a Java backend/API
+- Add persistent database storage
+- Implement secure authentication and authorization
+- Add server-side transaction validation
+- Build detailed transaction history and admin dashboard
+- Add production-grade security controls
 
+## 👨‍💻 Author
+
+**Anuj Tiwari**  
 B.Tech CSE – Artificial Intelligence & Machine Learning
 
-GitHub:
-https://github.com/anujtiwari2403-alt
+GitHub: https://github.com/anujtiwari2403-alt  
+LinkedIn: https://www.linkedin.com/in/anuj-tiwari-4905b6335/
 
-LinkedIn:
-https://www.linkedin.com/in/anuj-tiwari-4905b6335/
+---
 
-⭐ If you find this project useful, consider giving it a star!
+**Academic project disclaimer:** BankFlow is an educational project and is not intended for real banking or financial transactions.
